@@ -50,4 +50,4 @@ Esta Wiki está organizada nas seguintes seções:
 
 ## 👨‍💻 Projeto Acadêmico
 
-Desenvolvido para a disciplina **Projeto de Software**.
+Desenvolvido para a disciplina **Projeto de Software** pelos estudantes Gustavo Santos e João Honorato.
