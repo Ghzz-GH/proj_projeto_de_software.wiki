@@ -33,8 +33,8 @@ O FeiraFlix propõe:
 
 ## 🚀 Acesso rápido
 
-- 🎥 [Ver demonstração do projeto](Video-do-Projeto)
 - 📄 [Ver protótipo de telas](Prototipo-de-Telas)
+- 🎥 [Ver demonstração do projeto](Video-do-Projeto)
 
 ---
 
