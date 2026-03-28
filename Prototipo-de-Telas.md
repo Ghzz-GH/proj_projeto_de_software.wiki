@@ -23,6 +23,19 @@ O documento contém:
 
 ---
 
+## 🔄 Fluxo do usuário
+
+O protótipo segue o fluxo principal definido no enunciado da disciplina:
+
+1. Validação do usuário via SMS  
+2. Escolha do plano de assinatura  
+3. Seleção de produtos (frutas, legumes e verduras)  
+4. Definição do endereço de entrega  
+5. Pagamento  
+6. Confirmação da assinatura  
+
+---
+
 ## 🎯 Objetivo do protótipo
 
 O protótipo foi desenvolvido para:
