@@ -6,14 +6,16 @@ O diagrama foi construído seguindo o método sistemático de identificação de
 
 ## 🖼️ Visualização do Diagrama
 
-![Diagrama](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/diagrama_de_classe.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/diagrama_de_classe_v2.svg?v=2" width="700"/>
+</p>
 
 ---
 
 ## 🔗 Acessar arquivo diretamente
 
-- 📌 [Abrir versão vetorial (SVG)](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/diagrama_classes/diagrama_de_classe.svg)
-- 📌 [Abrir imagem (PNG)](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/diagrama_classes/diagrama_de_classe.png)
+- 📌 [Abrir versão vetorial (SVG)](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/diagrama_classes/diagrama_de_classe_v2.svg)
+- 📌 [Abrir imagem (PNG)](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/diagrama_classes/diagrama_de_classe_v2.png)
 
 ---
 
