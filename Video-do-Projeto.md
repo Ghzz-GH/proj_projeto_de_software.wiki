@@ -16,6 +16,8 @@ O vídeo também está disponível diretamente no repositório:
 
 📁 `prototipo_telas/Video_telas_FeiraFlix.mp4`
 
+👉 [Abrir diretório do vídeo](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/prototipo_telas/Video_telas_FeiraFlix.mp4)
+
 ---
 
 ## 📌 Observações
