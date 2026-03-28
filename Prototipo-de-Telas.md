@@ -8,7 +8,7 @@ O protótipo do sistema FeiraFlix apresenta a estrutura visual e o fluxo de nave
 
 Clique abaixo para visualizar o documento completo:
 
-👉 [Abrir protótipo em PDF](../sequencia_telas_FeiraFlix.pdf)
+👉 [Abrir protótipo em PDF](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/prototipo_telas/sequencia_telas_FeiraFlix.pdf)
 
 ---
 
