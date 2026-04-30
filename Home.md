@@ -35,7 +35,7 @@ O FeiraFlix propõe:
 
 - 📄 [Ver protótipo de telas](Prototipo-de-Telas)
 - 🎥 [Ver demonstração do projeto](Video-do-Projeto)
-- 📊 [Ver diagrama de classes](Diagrama-de-Classes)
+- 📊 [Ver diagrama de Domínio](Diagrama-de-Classes)
 
 ---
 
