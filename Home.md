@@ -35,9 +35,7 @@ O FeiraFlix propõe:
 
 - 📄 [Ver protótipo de telas](Prototipo-de-Telas)
 - 🎥 [Ver demonstração do projeto](Video-do-Projeto)
-- 📊 [Ver diagrama de domínio](Diagrama-de-Dominio)
-- 🧱 [Ver diagramas de classes de projeto](Diagramas-de-Classes-de-Projeto)
-- 🔁 [Ver diagramas de sequência](Diagramas-de-Sequencia)
+- 📊 [Ver diagrama de classes](Diagrama-de-Classes)
 
 ---
 
@@ -47,9 +45,6 @@ Esta Wiki está organizada nas seguintes seções:
 
 - **Vídeo do Projeto**: Demonstração prática da solução  
 - **Protótipo de Telas**: Fluxo e interface do sistema  
-- **Diagrama de Domínio**: Modelagem conceitual do problema  
-- **Diagramas de Sequência**: Fluxos de interação do sistema  
-- **Diagramas de Classes de Projeto**: Estrutura técnica do sistema  
 
 ---
 
