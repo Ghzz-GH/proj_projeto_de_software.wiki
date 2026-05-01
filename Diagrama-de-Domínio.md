@@ -14,8 +14,8 @@ O diagrama foi construído seguindo o método sistemático de identificação de
 
 ## 🔗 Acessar arquivo diretamente
 
-- 📌 [Abrir versão vetorial (SVG)](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/diagrama_classes/diagrama_de_classe_.svg)
-- 📌 [Abrir imagem (PNG)](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/diagrama_classes/diagrama_de_classe_v2.png)
+- 📌 [Abrir versão vetorial (SVG)](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/diagrama_classes/dominio/diagrama_de_classe_.svg)
+- 📌 [Abrir imagem (PNG)](https://github.com/Ghzz-GH/proj_projeto_de_software/blob/main/diagrama_classes/dominio/diagrama_de_classe_v2.png)
 
 ---
 
