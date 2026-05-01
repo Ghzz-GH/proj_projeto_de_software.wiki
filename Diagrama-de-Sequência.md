@@ -42,7 +42,7 @@ O modelo segue a separação:
 
 ---
 
-## 📊 Diagrama
+## 📊 Diagrama (passível de zoom)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia.svg" width="900"/>
