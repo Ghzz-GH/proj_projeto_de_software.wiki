@@ -48,6 +48,9 @@ Esta Wiki está organizada nas seguintes seções:
 
 - **Vídeo do Projeto**: Demonstração prática da solução  
 - **Protótipo de Telas**: Fluxo e interface do sistema  
+- **Diagrama de Classes de Domínio**: Estrutura conceitual do sistema  
+- **Diagrama de Sequência**: Interações entre os componentes ao longo do fluxo  
+- **Diagrama de Classes de Projeto**: Estrutura detalhada com Boundary, Control e Entity  
 
 ---
 
