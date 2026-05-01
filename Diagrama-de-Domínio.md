@@ -102,3 +102,9 @@ O modelo representa fielmente o fluxo do sistema:
 2. A assinatura gera pedidos recorrentes
 3. Pedidos possuem itens (produtos)
 4. Cada pedido possui pagamento e entrega
+
+---
+
+## 👨‍💻 Projeto Acadêmico
+
+Desenvolvido para a disciplina **Projeto de Software** pelos estudantes Gustavo Santos e João Honorato.
