@@ -43,3 +43,9 @@ O protótipo foi desenvolvido para:
 - Validar a experiência do usuário  
 - Definir a estrutura do sistema  
 - Facilitar o desenvolvimento futuro  
+
+---
+
+## 👨‍💻 Projeto Acadêmico
+
+Desenvolvido para a disciplina **Projeto de Software** pelos estudantes Gustavo Santos e João Honorato.
