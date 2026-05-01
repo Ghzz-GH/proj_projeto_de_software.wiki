@@ -58,6 +58,9 @@ Esta Wiki está organizada nas seguintes seções:
 
 Os materiais também estão disponíveis diretamente no repositório:
 
+📁 `prototipo_telas`  
+👉 [Abrir diretório](https://github.com/Ghzz-GH/proj_projeto_de_software/tree/main/prototipo_telas)
+
 📁 `diagrama_classes/dominio`  
 👉 [Abrir diretório](https://github.com/Ghzz-GH/proj_projeto_de_software/tree/main/diagrama_classes/dominio)
 
@@ -66,9 +69,6 @@ Os materiais também estão disponíveis diretamente no repositório:
 
 📁 `diagrama_sequencia`  
 👉 [Abrir diretório](https://github.com/Ghzz-GH/proj_projeto_de_software/tree/main/diagrama_sequencia)
-
-📁 `prototipo_telas`  
-👉 [Abrir diretório](https://github.com/Ghzz-GH/proj_projeto_de_software/tree/main/prototipo_telas)
 
 ---
 
