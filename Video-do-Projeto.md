@@ -26,3 +26,9 @@ O vídeo apresenta:
 - Navegação pelas telas
 - Fluxo principal do usuário
 - Funcionalidades essenciais do sistema
+
+---
+
+## 👨‍💻 Projeto Acadêmico
+
+Desenvolvido para a disciplina **Projeto de Software** pelos estudantes Gustavo Santos e João Honorato.
