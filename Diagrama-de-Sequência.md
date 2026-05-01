@@ -55,6 +55,9 @@ O modelo segue a separação:
 Caso necessário, o diagrama também pode ser acessado diretamente:
 
 - 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia.svg)
+- 📌 [Abrir imagem (PNG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia.png)
+- 📌 [Abrir imagem (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia.pdf)
+
 
 ---
 
