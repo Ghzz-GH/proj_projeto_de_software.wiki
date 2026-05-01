@@ -35,7 +35,7 @@ O sistema segue o padrão **BCE (Boundary-Control-Entity)**:
 
 ---
 
-## 📊 Diagrama
+## 📊 Diagrama (Passível de zoom)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/de_projeto/diagrama_classe_projeto.svg" width="900"/>
