@@ -102,15 +102,6 @@ Este diagrama está diretamente relacionado com:
 
 ---
 
-## 📎 Navegação
-
-- [Página Inicial](Home)
-- [Protótipo de Telas](Prototipo-de-Telas)
-- [Diagrama de Sequência](Diagrama-de-Sequência)
-- [Diagrama de Classes de Domínio](Diagrama-de-Classes)
-
----
-
 ## 👨‍💻 Projeto Acadêmico
 
 Desenvolvido para a disciplina **Projeto de Software** pelos estudantes Gustavo Santos e João Honorato.
