@@ -54,6 +54,24 @@ Esta Wiki está organizada nas seguintes seções:
 
 ---
 
+## 📂 Arquivos no repositório
+
+Os materiais também estão disponíveis diretamente no repositório:
+
+📁 `diagrama_classes/dominio`  
+👉 [Abrir diretório](https://github.com/Ghzz-GH/proj_projeto_de_software/tree/main/diagrama_classes/dominio)
+
+📁 `diagrama_classes/de_projeto`  
+👉 [Abrir diretório](https://github.com/Ghzz-GH/proj_projeto_de_software/tree/main/diagrama_classes/de_projeto)
+
+📁 `diagrama_sequencia`  
+👉 [Abrir diretório](https://github.com/Ghzz-GH/proj_projeto_de_software/tree/main/diagrama_sequencia)
+
+📁 `prototipo_telas`  
+👉 [Abrir diretório](https://github.com/Ghzz-GH/proj_projeto_de_software/tree/main/prototipo_telas)
+
+---
+
 ## 👨‍💻 Projeto Acadêmico
 
 Desenvolvido para a disciplina **Projeto de Software** pelos estudantes Gustavo Santos e João Honorato.
