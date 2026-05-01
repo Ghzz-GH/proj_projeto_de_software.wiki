@@ -84,6 +84,6 @@ Este diagrama está diretamente relacionado com:
 
 ---
 
-## 👨‍💻 Autores
+## 👨‍💻 Projeto Acadêmico
 
-Projeto desenvolvido na disciplina de **Projeto de Software**.
+Desenvolvido para a disciplina **Projeto de Software** pelos estudantes Gustavo Santos e João Honorato.
