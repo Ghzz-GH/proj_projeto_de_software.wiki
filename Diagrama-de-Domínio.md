@@ -4,7 +4,7 @@ O diagrama foi construído seguindo o método sistemático de identificação de
 
 ---
 
-## 🖼️ Visualização do Diagrama
+## 🖼️ Visualização do Diagrama (Passível de zoom)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/dominio/diagrama_de_classe_v2.svg?v=2" width="700"/>
