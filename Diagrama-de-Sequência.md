@@ -6,16 +6,11 @@
 
 O diagrama de sequência do **FeiraFlix** representa a interação entre o assinante e o sistema ao longo de todo o processo de assinatura semanal.
 
-Ele cobre, de forma integrada, os principais cenários do sistema:
+Ele foi estruturado em **três fluxos principais**, refletindo fielmente o comportamento do sistema:
 
-- Criação de conta
-- Autenticação via SMS
-- Seleção de plano
-- Montagem da cesta semanal
-- Informar endereço
-- Processamento de pagamento
-- Geração de protocolo
-- Agendamento e acompanhamento da entrega
+- **Fluxo 1 — Criação de conta e validação de e-mail**
+- **Fluxo 2 — Assinatura de plano e pagamento**
+- **Fluxo 3 — Definição da cesta semanal**
 
 ---
 
@@ -25,7 +20,10 @@ Este diagrama tem como objetivo:
 
 - Demonstrar a **ordem das interações**
 - Evidenciar a **troca de mensagens entre os objetos**
-- Aplicar os conceitos de:
+- Representar cenários completos com:
+  - Fluxos alternativos (`alt`)
+  - Repetições (`loop`)
+- Aplicar o padrão:
   - Boundary (interface)
   - Control (controladores)
   - Entity (objetos de domínio)
@@ -34,18 +32,18 @@ Este diagrama tem como objetivo:
 
 ## 🏗️ Padrão Arquitetural Aplicado
 
-O modelo segue a separação:
+O modelo segue o padrão **BCE (Boundary-Control-Entity)**:
 
-- **Boundary** → Interface com o usuário (TelaApp)
-- **Control** → Regras de negócio (Controllers)
-- **Entity** → Domínio do sistema (Assinatura, Cesta, Produto, etc.)
+- **Boundary** → Interfaces do sistema (ex: CadastroPagina, AssinaturaPagina, CestaPagina)
+- **Control** → Orquestração das regras de negócio (Controllers)
+- **Entity** → Objetos de domínio (Assinatura, Cesta, Produto, etc.)
 
 ---
 
 ## 📊 Diagrama (passível de zoom)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia.svg" width="900"/>
+  <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.svg" width="900"/>
 </p>
 
 ---
@@ -54,26 +52,32 @@ O modelo segue a separação:
 
 Caso necessário, o diagrama também pode ser acessado diretamente:
 
-- 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia.svg)
-- 📌 [Abrir imagem (PNG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia.png)
-- 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia.pdf)
-
+- 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.svg)
+- 📌 [Abrir imagem (PNG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.png)
+- 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.pdf)
 
 ---
 
 ## 🔍 Observações Importantes
 
-- O fluxo contempla **validações e decisões importantes**, como:
-  - Autenticação do usuário
-  - Validação de pagamento
-  - Aprovação ou recusa da transação
+- O fluxo contempla **validações críticas do sistema**, como:
+  - Validação de dados no cadastro
+  - Validação de token de e-mail (incluindo expiração e reenvio)
+  - Validação de pagamento com múltiplas tentativas
+  - Validação de limites da cesta conforme o plano
 
-- As mensagens de retorno foram utilizadas **apenas quando agregam valor semântico**, evitando poluição visual.
+- Foram modelados **cenários alternativos importantes**, como:
+  - E-mail já cadastrado
+  - Token inválido ou expirado
+  - Pagamento recusado
+  - Produto indisponível
+  - Limite de cesta excedido
+  - Assinatura inativa
 
-- O diagrama foi estruturado para manter correspondência direta com:
-  - O **caso de uso**
-  - O **protótipo de telas**
-  - O **diagrama de classes de domínio**
+- O diagrama foi organizado em blocos para:
+  - Melhor **legibilidade**
+  - Correspondência direta com os **casos de uso**
+  - Alinhamento com o **protótipo de telas**
 
 ---
 
@@ -82,6 +86,7 @@ Caso necessário, o diagrama também pode ser acessado diretamente:
 Este diagrama está diretamente relacionado com:
 
 - 📦 Diagrama de Classes de Domínio
+- 🧩 Diagrama de Classes de Projeto
 - 🎨 Protótipo de Telas
 - 📄 Casos de Uso do Sistema
 
