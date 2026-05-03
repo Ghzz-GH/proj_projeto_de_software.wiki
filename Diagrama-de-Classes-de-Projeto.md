@@ -1,4 +1,4 @@
-# 🧩 Diagrama de Classes de Projeto — FeiraFlix_v2
+# 🧩 Diagrama de Classes de Projeto — FeiraFlix
 
 ---
 
