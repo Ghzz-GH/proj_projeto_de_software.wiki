@@ -1,16 +1,16 @@
 # 🔄 Diagrama de Sequência — FeiraFlix
 
----
-
 ## 📌 Visão Geral
 
 O diagrama de sequência do **FeiraFlix** representa a interação entre o assinante e o sistema ao longo de todo o processo de assinatura semanal.
 
-Ele foi estruturado em **três fluxos principais**, refletindo fielmente o comportamento do sistema:
+Diferente da versão anterior, este diagrama foi refinado para refletir corretamente o padrão arquitetural **BCE (Boundary-Control-Entity)** e a separação clara de responsabilidades.
 
-- **Fluxo 1 — Criação de conta e validação de e-mail**
-- **Fluxo 2 — Assinatura de plano e pagamento**
-- **Fluxo 3 — Definição da cesta semanal**
+Ele está estruturado em três grandes momentos do fluxo:
+
+- **Fluxo 1 — Cadastro e validação do assinante**
+- **Fluxo 2 — Seleção e assinatura de plano**
+- **Fluxo 3 — Montagem da cesta e configuração da entrega**
 
 ---
 
@@ -18,15 +18,12 @@ Ele foi estruturado em **três fluxos principais**, refletindo fielmente o compo
 
 Este diagrama tem como objetivo:
 
-- Demonstrar a **ordem das interações**
-- Evidenciar a **troca de mensagens entre os objetos**
-- Representar cenários completos com:
-  - Fluxos alternativos (`alt`)
-  - Repetições (`loop`)
-- Aplicar o padrão:
-  - Boundary (interface)
-  - Control (controladores)
-  - Entity (objetos de domínio)
+- Demonstrar a **sequência real das interações**
+- Evidenciar a **responsabilidade de cada camada (BCE)**
+- Representar o comportamento completo do sistema com:
+  - **Fluxos alternativos (`alt`)**
+  - **Validações de regras de negócio**
+- Garantir aderência ao **caso de uso** e ao **protótipo**
 
 ---
 
@@ -34,9 +31,17 @@ Este diagrama tem como objetivo:
 
 O modelo segue o padrão **BCE (Boundary-Control-Entity)**:
 
-- **Boundary** → Interfaces do sistema (ex: CadastroPagina, AssinaturaPagina, CestaPagina)
-- **Control** → Orquestração das regras de negócio (Controllers)
-- **Entity** → Objetos de domínio (Assinatura, Cesta, Produto, etc.)
+- **Boundary (Fronteira)**  
+  Responsável pela interação com o usuário  
+  Ex: `guiaAssinatura`
+
+- **Control (Controller)**  
+  Responsável por orquestrar o fluxo e aplicar regras de negócio  
+  Ex: `ControleAssinaturas`
+
+- **Entity (Entidade)**  
+  Representa os objetos do domínio do sistema  
+  Ex: `Assinante`, `Plano`, `Assinatura`, `Cesta`, `Produto`, etc.
 
 ---
 
@@ -52,32 +57,40 @@ O modelo segue o padrão **BCE (Boundary-Control-Entity)**:
 
 Caso necessário, o diagrama também pode ser acessado diretamente:
 
-- 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.svg)
-- 📌 [Abrir imagem (PNG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.png)
+- 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.svg)  
+- 📌 [Abrir imagem (PNG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.png)  
 - 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.pdf)
 
 ---
 
 ## 🔍 Observações Importantes
 
-- O fluxo contempla **validações críticas do sistema**, como:
-  - Validação de dados no cadastro
-  - Validação de token de e-mail (incluindo expiração e reenvio)
-  - Validação de pagamento com múltiplas tentativas
-  - Validação de limites da cesta conforme o plano
+- O fluxo contempla **todo o ciclo de vida da assinatura**, incluindo:
 
-- Foram modelados **cenários alternativos importantes**, como:
-  - E-mail já cadastrado
-  - Token inválido ou expirado
-  - Pagamento recusado
-  - Produto indisponível
-  - Limite de cesta excedido
-  - Assinatura inativa
+  - Criação de conta com verificação de duplicidade (e-mail já cadastrado)
+  - Validação de código de confirmação (com cenário de erro)
+  - Consulta e seleção de planos disponíveis
+  - Criação da assinatura vinculada ao assinante
+  - Criação automática da cesta e estrutura inicial de entrega
 
-- O diagrama foi organizado em blocos para:
-  - Melhor **legibilidade**
-  - Correspondência direta com os **casos de uso**
-  - Alinhamento com o **protótipo de telas**
+- Foram modeladas **regras de negócio importantes**, como:
+
+  - Validação de existência do assinante
+  - Validação de código de verificação
+  - Validação de disponibilidade do plano
+  - Validação de limites do plano (quantidade/peso)
+
+- A montagem da cesta ocorre de forma **controlada pelo domínio**, garantindo:
+
+  - Inclusão de itens conforme regras do plano
+  - Atualização incremental da cesta
+  - Feedback imediato ao usuário
+
+- O diagrama evidencia corretamente a:
+
+  - Separação entre interface, controle e domínio
+  - Centralização da lógica no **Controller**
+  - Responsabilidade das entidades na validação e consistência
 
 ---
 
@@ -85,12 +98,13 @@ Caso necessário, o diagrama também pode ser acessado diretamente:
 
 Este diagrama está diretamente relacionado com:
 
-- 📦 Diagrama de Classes de Domínio
-- 🧩 Diagrama de Classes de Projeto
-- 🎨 Protótipo de Telas
-- 📄 Casos de Uso do Sistema
+- 📦 Diagrama de Classes de Domínio  
+- 🧩 Diagrama de Classes de Projeto  
+- 🎨 Protótipo de Telas  
+- 📄 Casos de Uso do Sistema  
 
 ---
+ 
 
 ## 👨‍💻 Projeto Acadêmico
 
