@@ -48,7 +48,7 @@ O modelo segue o padrão **BCE (Boundary-Control-Entity)**:
 ## 📊 Diagrama (passível de zoom)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/DiagramaDeSequenciaFinalv3.svg" width="900"/>
+  <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v3.svg" width="900"/>
 </p>
 
 ---
@@ -57,9 +57,8 @@ O modelo segue o padrão **BCE (Boundary-Control-Entity)**:
 
 Caso necessário, o diagrama também pode ser acessado diretamente:
 
-- 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/DiagramaDeSequenciaFinalv3.svg)  
-- 📌 [Abrir imagem (PNG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v2.png)  
-- 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/DiagramaDeSequenciaFinalv3..pdf)
+- 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v3.svg)  
+- 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v3.pdf)
 
 ---
 
