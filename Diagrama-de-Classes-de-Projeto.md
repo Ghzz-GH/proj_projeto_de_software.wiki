@@ -4,14 +4,13 @@
 
 ## 📌 Visão Geral
 
-O diagrama de classes de projeto do **FeiraFlix** representa a estrutura detalhada do sistema sob a perspectiva de implementação, seguindo rigorosamente o fluxo definido no diagrama de sequência.
+O diagrama de classes de projeto do **FeiraFlix** representa a estrutura detalhada do sistema sob a perspectiva de implementação, seguindo diretamente o fluxo definido no diagrama de sequência.
 
-Diferente do diagrama de domínio, este modelo inclui explicitamente:
+Diferente da versão anterior (mais distribuída em múltiplos controllers e telas), este modelo adota uma abordagem mais centralizada, com:
 
-- Interfaces do sistema (Boundary)
-- Controladores de aplicação (Control)
-- Entidades do domínio (Entity)
-- Serviços auxiliares (ex: envio de e-mail)
+- Uma interface principal de interação (**Boundary**)
+- Um controlador central (**Controller**)
+- Entidades de domínio responsáveis pelas regras de negócio (**Entity**)
 
 ---
 
@@ -22,7 +21,7 @@ Este diagrama tem como objetivo:
 - Definir a **estrutura orientada a objetos do sistema**
 - Representar as **responsabilidades de cada classe**
 - Evidenciar os **relacionamentos entre os componentes**
-- Garantir alinhamento direto com o **diagrama de sequência (v2)**
+- Garantir alinhamento direto com o **diagrama de sequência correspondente**
 
 ---
 
@@ -30,71 +29,68 @@ Este diagrama tem como objetivo:
 
 O sistema segue o padrão **BCE (Boundary-Control-Entity)**:
 
-- **Boundary** → Interfaces específicas por fluxo
-- **Control** → Orquestração dos casos de uso
-- **Entity** → Núcleo do domínio
-- **Service** → Integrações externas (ex: e-mail)
+- **Boundary (Fronteira)**  
+  Responsável pela interação com o usuário  
+  Ex: `guiaAssinatura`
+
+- **Control (Controller)**  
+  Responsável por coordenar o fluxo do sistema  
+  Ex: `ControleAssinaturas`
+
+- **Entity (Entidade)**  
+  Representa os objetos do domínio e suas regras  
+  Ex: `Assinante`, `Plano`, `Cesta`, `Produto`, etc.
 
 ---
 
 ## 📊 Diagrama (Passível de zoom)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/de_projeto/diagrama_classe_projeto_v2.svg" width="900"/>
+  <img src="https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/de_projeto/diagrama_classe_projeto_v3.svg" width="900"/>
 </p>
 
 ---
 
 ## 📥 Download
 
-- 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/de_projeto/diagrama_classe_projeto_v2.svg)
-- 📌 [Abrir imagem (PNG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/de_projeto/diagrama_classe_projeto_v2.png)
-- 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/de_projeto/diagrama_classe_projeto_v2.pdf)
+- 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/de_projeto/diagrama_classe_projeto_v3.svg)
+- 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_classes/de_projeto/diagrama_classe_projeto_v3.pdf)
 
 ---
 
 ## 🔍 Principais Componentes
 
-### 🔹 Boundary (Interfaces)
+### 🔹 Boundary (Interface)
 
-Diferente da versão anterior, o sistema agora utiliza **múltiplas telas especializadas**, refletindo o fluxo real do usuário:
+O sistema possui uma interface principal:
 
-- **CadastroPagina**
-- **ValidacaoEmailPagina**
-- **AssinaturaPagina**
-- **CestaPagina**
-- **CatalogoPagina**
+- **guiaAssinatura**
 
-👉 Cada uma representa um ponto específico da jornada do usuário no sistema.
+Responsável por:
+
+- Exibir formulários de cadastro
+- Apresentar planos disponíveis
+- Exibir e atualizar a cesta do assinante
+
+👉 Atua como ponto único de interação entre usuário e sistema.
 
 ---
 
-### 🔹 Control (Controladores)
+### 🔹 Control (Controlador)
 
-Os controladores foram refinados para refletir os **casos de uso reais**:
+O sistema utiliza um controlador central:
 
-- **CadastroController**
-  - Criação de conta
-  - Validação de e-mail
-  - Reenvio de token
+- **ControleAssinaturas**
 
-- **AssinaturaController**
-  - Listagem de planos
-  - Seleção de opções
-  - Criação e ativação de assinatura
-  - Processamento de pagamento
+Responsável por:
 
-- **CestaController**
-  - Abertura da cesta semanal
-  - Adição de produtos
-  - Validação de limites
-  - Confirmação da cesta
+- Criar assinantes
+- Validar códigos de confirmação
+- Gerenciar seleção de planos
+- Controlar adição de itens na cesta
+- Orquestrar todo o fluxo da assinatura
 
-- **CatalogoController**
-  - Consulta de produtos por categoria
-  - Verificação de disponibilidade
-
-👉 Esses controllers seguem exatamente os fluxos definidos no diagrama de sequência.
+👉 Centraliza a lógica de aplicação e coordena as entidades.
 
 ---
 
@@ -102,56 +98,74 @@ Os controladores foram refinados para refletir os **casos de uso reais**:
 
 As entidades representam o núcleo do sistema:
 
-- **Usuario (abstrato)**
 - **Assinante**
-- **Assinatura**
+  - Dados do usuário
+  - Geração e validação de código
+
+- **ColecaoAssinantes**
+  - Armazena e gerencia os assinantes cadastrados
+
 - **Plano**
-- **OpcaoPlano**
-- **CestaSemanal**
+  - Define regras e itens permitidos
+
+- **Assinatura**
+  - Vincula assinante ao plano
+  - Controla regras (ex: limites)
+
+- **Cesta**
+  - Representa a seleção semanal de produtos
+
 - **ItemCesta**
+  - Representa cada item escolhido
+
 - **Produto**
-- **CatalogoProduto**
-- **Endereco**
-- **Pagamento**
-- **CartaoCredito**
-- **Protocolo**
+  - Contém informações dos produtos disponíveis
+
 - **Entrega**
-- **TokenValidacao**
+  - Representa a preparação e vínculo da entrega com a cesta
 
-👉 Agora inclui explicitamente:
-- **Token de validação**
-- **Status do usuário (PENDENTE_VALIDACAO / ATIVO)**
+👉 As entidades são responsáveis pela consistência e regras do domínio.
 
 ---
 
-### 🔹 Services
+## 🔄 Correspondência com o Diagrama de Sequência
 
-- **ServicoEmail**
-  - Envio de e-mail de validação
-  - Envio de confirmação de assinatura
+O diagrama está alinhado com os principais fluxos:
 
-👉 Representa integração externa (fora do domínio principal)
+### 1️⃣ Cadastro do Assinante
+
+- guiaAssinatura → ControleAssinaturas → ColecaoAssinantes → Assinante
+
+Inclui:
+
+- Verificação de duplicidade
+- Criação do assinante
+- Geração e validação de código
 
 ---
 
-## 🔄 Correspondência com o Diagrama de Sequência (v2)
+### 2️⃣ Seleção de Plano e Criação da Assinatura
 
-O diagrama de classes está diretamente alinhado com os **3 grandes fluxos do sistema**:
+- ControleAssinaturas → Plano → Assinatura
 
-### 1️⃣ Criação de Conta
-- CadastroPagina → CadastroController → Assinante + TokenValidacao + ServicoEmail
+Inclui:
 
-### 2️⃣ Assinatura de Plano
-- AssinaturaPagina → AssinaturaController → Plano → OpcaoPlano → Assinatura → Pagamento → Protocolo
+- Consulta de planos
+- Validação de disponibilidade
+- Vinculação do plano à assinatura
 
-### 3️⃣ Montagem da Cesta
-- CestaPagina → CestaController → CestaSemanal → ItemCesta → Produto → Entrega
+---
 
-👉 Essa divisão garante rastreabilidade completa entre:
-- Caso de uso
-- Protótipo
-- Sequência
-- Classes
+### 3️⃣ Montagem da Cesta e Entrega
+
+- ControleAssinaturas → Cesta → ItemCesta → Produto → Entrega
+
+Inclui:
+
+- Criação da cesta
+- Adição de itens
+- Validação de limites do plano
+- Preparação da entrega
 
 ---
 
@@ -159,24 +173,26 @@ O diagrama de classes está diretamente alinhado com os **3 grandes fluxos do si
 
 Este diagrama está diretamente relacionado com:
 
-- 🔄 Diagrama de Sequência (v2)
-- 📦 Diagrama de Classes de Domínio
-- 🎨 Protótipo de Telas
-- 📄 Casos de Uso
+- 🔄 Diagrama de Sequência  
+- 📦 Diagrama de Classes de Domínio  
+- 🎨 Protótipo de Telas  
+- 📄 Casos de Uso  
 
 ---
 
 ## 🔍 Observações Importantes
 
-- O modelo evoluiu de uma abordagem genérica (**TelaApp única**) para uma abordagem **orientada a fluxo real**
-- A separação entre responsabilidades está mais clara:
-  - Interface ≠ Regra de negócio ≠ Domínio
-- O sistema agora contempla explicitamente:
-  - Criação de conta
-  - Validação de e-mail
-  - Tentativas de pagamento
-  - Controle de status da assinatura
-  - Definição semanal da cesta
+- O modelo adota uma abordagem **mais enxuta e centralizada**, facilitando o entendimento
+- A separação de responsabilidades segue claramente o padrão BCE:
+  - Interface → interação
+  - Controller → fluxo
+  - Entidade → regras de negócio
+- O sistema contempla:
+  - Cadastro com validação
+  - Seleção de plano
+  - Controle de limites da assinatura
+  - Montagem da cesta
+  - Preparação da entrega
 
 ---
 
