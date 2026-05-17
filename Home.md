@@ -34,7 +34,7 @@ O FeiraFlix propõe:
 ## 🚀 Acesso rápido
 
 - 📄 [Ver protótipo de telas](Prototipo-de-Telas)
-- 🎥 [Ver demonstração do projeto](Video-do-Projeto)
+- 🎥 [Ver demonstração do projeto em protótipo de telas](Video-do-Projeto)
 - 📊 [Ver diagrama de Domínio](Diagrama-de-Domínio)
 - 📊 [Ver diagrama de Sequência](Diagrama-de-Sequência)
 - 📊 [Ver diagrama de Classes de Projeto](Diagrama-de-Classes-de-Projeto)
