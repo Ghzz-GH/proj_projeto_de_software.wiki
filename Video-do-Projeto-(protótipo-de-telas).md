@@ -1,6 +1,6 @@
 # 🎥 Demonstração do Projeto
 
-Nesta seção você pode visualizar o funcionamento do sistema FeiraFlix.
+Nesta seção você pode visualizar o funcionamento do sistema FeiraFlix em protótipo.
 
 ---
 
