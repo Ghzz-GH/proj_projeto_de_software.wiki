@@ -38,6 +38,7 @@ O FeiraFlix propõe:
 - 📊 [Ver diagrama de Domínio](Diagrama-de-Domínio)
 - 📊 [Ver diagrama de Sequência](Diagrama-de-Sequência)
 - 📊 [Ver diagrama de Classes de Projeto](Diagrama-de-Classes-de-Projeto)
+- 🎥 [Ver demonstração da implementação em Java](Video-da-implementacao-em-java)
 
 
 ---
