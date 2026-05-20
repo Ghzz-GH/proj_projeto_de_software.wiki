@@ -38,7 +38,7 @@ O vídeo foi desenvolvido com o objetivo de:
 
 O vídeo pode ser acessado diretamente aqui: 
 
-[![Assista ao vídeo](https://img.youtube.com/vi/9ogJrJSjoQs/0.jpg)](https://youtu.be/9ogJrJSjoQs)
+[![Assista ao vídeo](https://img.youtube.com/vi/6Cy5h12QKJQ/0.jpg)](https://youtu.be/6Cy5h12QKJQ)
 
 ---
 
