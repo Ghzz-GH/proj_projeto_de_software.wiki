@@ -58,7 +58,7 @@ O modelo segue o padrão **BCE (Boundary-Control-Entity)**:
 Caso necessário, o diagrama também pode ser acessado diretamente:
 
 - 📌 [Abrir imagem (SVG)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v3.svg)  
-- 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v3.pdf)
+- 📌 [Fazer Download (PDF)](https://raw.githubusercontent.com/Ghzz-GH/proj_projeto_de_software/main/diagrama_sequencia/diagrama_sequencia_v3 (1).pdf)
 
 ---
 
